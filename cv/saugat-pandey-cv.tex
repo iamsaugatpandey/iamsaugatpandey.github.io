@@ -1,0 +1,287 @@
+% =====================================================================
+%  Saugat Pandey -- Curriculum Vitae
+%  Build:  latexmk saugat-pandey-cv.tex     (uses LuaLaTeX, see .latexmkrc)
+%     or:  lualatex saugat-pandey-cv.tex   (run twice for page totals)
+%
+%  Quick reference (all defined in spcv.sty)
+%    \cvsection{Title}                 numbered section
+%    \cvsub{Label}                     small uppercase subsection label
+%    \entry{date}{text \\ more}        standard entry, date in the gutter
+%    \row{date}{text}                  compact one-line entry
+%    \pub{year}{id}{title}{authors}{venue}{links}
+%    \what{..} bold   \sub{..} grey line   \me  my name (underlined)
+%    \doi{..} \arxiv{..} \link{label}{url} \award{..} \acc{27}
+%    \score{label}{mine}{dept avg}     inline teaching score
+% =====================================================================
+\documentclass[10pt]{article}
+\usepackage{spcv}
+
+\hypersetup{
+  pdftitle   = {Saugat Pandey -- Curriculum Vitae},
+  pdfauthor  = {Saugat Pandey},
+  pdfsubject = {Curriculum Vitae},
+  pdfkeywords= {visualization, visualization literacy, trust, human-AI, HCI}}
+
+\begin{document}
+
+\cvheader
+  {Saugat Pandey}
+  {Assistant Professor of Computer Science, Furman University\\
+   Director, \href{https://themochalab.github.io/}{The MOCHA Lab}}
+  {I study how people read, trust, and reason with visual data,
+   and what changes when AI is in the loop.}
+  {\contact{\faEnvelope[regular]}{spandey2@furman.edu}{mailto:spandey2@furman.edu}%
+   \contact{\faGlobe}{iamsaugatpandey.github.io}{https://iamsaugatpandey.github.io}%
+   \contact{\faOrcid}{0000-0002-7429-6575}{https://orcid.org/0000-0002-7429-6575}%
+   \contact{\faGraduationCap}{Scholar}{https://scholar.google.com/citations?user=RCC_DfYAAAAJ&hl=en}%
+   \contact{\faGithub}{GitHub}{https://github.com/iamsaugatpandey}%
+   \contact{\faLinkedinIn}{LinkedIn}{https://www.linkedin.com/in/iamsaugatpandey/}}
+  {UPDATED DEC 2026}
+
+\begin{cvbody}
+
+% ---------------------------------------------------------------------
+\cvsection{Appointments}
+
+\entry{2026--}{\what{Assistant Professor}, Department of Computer Science, Furman University\\
+  Director, \href{https://themochalab.github.io/}{The MOCHA Lab}\\
+  Faculty Advisor, Furman University ACM Student Chapter\\
+  \sub{Greenville, South Carolina}}
+
+% ---------------------------------------------------------------------
+\cvsection{Education}
+
+\entry{2026}{\what{Ph.D. in Computer Science \& Engineering}, Washington University in St.\ Louis\\
+  Advisor: \href{https://alvitta.com/}{Alvitta Ottley}\sep
+  \href{http://visualdata.wustl.edu/}{Visual Interface and Behavior Exploration (VIBE) Lab}}
+
+\entry{2024}{\what{M.S. in Computer Science}, Washington University in St.\ Louis\\
+  Advisor: Alvitta Ottley}
+
+\entry{2021}{\what{B.S. in Computer Science \& Mathematics}, Beloit College\\
+  Advisor: Eyad Haj Said}
+
+% ---------------------------------------------------------------------
+\cvsection{Honors \& Awards}
+
+\cvsub{Research \& academic}
+\row{2025}{\what{First Prize}, COVID Information Commons Student Paper Challenge, Columbia University}
+\row{2023, 2025}{\what{Departmental Honors} (top 15--20\%), Computer Science \& Engineering, Washington University in St.\ Louis}
+\row{2023}{\what{Best Paper Award}, EuroVis, for \emph{Mini-VLAT} \refs{P1}}
+\row{2021}{\what{Conwell-Huffer Endowed Prize in Mathematics}, outstanding senior in mathematics or computer science, Beloit College}
+\row{2020}{\what{Walter S. Haven Physics/Astronomy Prize}, outstanding summer research project, Beloit College}
+
+\cvsub{Reviewing}
+\row{2026}{\what{Highly Useful Review}, IEEE Visualization and Visual Analytics Conference (VIS)}
+\row{2025}{\what{Special Recognition for Review}, Eurographics Conference on Visualization (EuroVis)}
+\row{2024}{\what{Highly Useful Review}, IEEE Pacific Visualization Conference (PacificVis)}
+
+% ---------------------------------------------------------------------
+\cvsection{Publications}
+
+\cvnote{Full papers at IEEE VIS, EuroVis, and ACM CHI are archival and highly selective;
+  VIS papers appear in IEEE TVCG and EuroVis papers in Computer Graphics Forum.
+  My name is \me.}
+
+\cvsub{Under review}
+\cvnote{Titles only while review is anonymous.}
+
+\pub{2026}{R1}
+  {False-Positive Rates of Detectors of AI-generated Chest Radiographs across Held-out Public Datasets}
+  {\me}
+  {Under review}
+  {}
+
+\cvsub{Journal \& peer-reviewed conference papers}
+
+\pub{2025}{P6}
+  {Estimating PM\textsubscript{2.5} Concentrations at Public Schools in North Carolina Using Multiple Data Sources and Interpolation Methods}
+  {Rachel Carroll, Paul Bailey, \me, Dana McCalla, Thomas Snyder}
+  {Scientific Reports 15, 42600}
+  {\doi{10.1038/s41598-025-26539-3}}
+
+\pub{}{P5}
+  {Benchmarking Visual Language Models on Standardized Visualization Literacy Tests}
+  {\me, Alvitta Ottley}
+  {Computer Graphics Forum 44(3)\sep EuroVis 2025}
+  {\doi{10.1111/cgf.70137}\acc{27}}
+
+\pub{}{P4}
+  {Trustworthy by Design: The Viewer's Perspective on Trust in Data Visualization}
+  {Oen G. McKinley, \me, Alvitta Ottley}
+  {ACM Conference on Human Factors in Computing Systems (CHI)}
+  {\doi{10.1145/3706598.3713824}\arxiv{2503.10892}\acc{24.5}}
+
+\pub{2024}{P3}
+  {Building and Eroding: Exogenous and Endogenous Factors that Influence Subjective Trust in Visualization}
+  {R.\ Jordan Crouser, Syrine Matoussi, Lan Kung, \me, Oen G. McKinley, Alvitta Ottley}
+  {IEEE Visualization and Visual Analytics Conference (VIS)}
+  {\doi{10.1109/vis55277.2024.00069}\arxiv{2408.03800}\acc{23.2}}
+
+\pub{2023}{P2}
+  {Do You Trust What You See? Toward a Multidimensional Measure of Trust in Visualization}
+  {\me, Oen G. McKinley, R.\ Jordan Crouser, Alvitta Ottley}
+  {IEEE Visualization and Visual Analytics Conference (VIS)}
+  {\doi{10.1109/vis54172.2023.00014}\arxiv{2308.04727}\acc{25.8}}
+
+\pub{}{P1}
+  {Mini-VLAT: A Short and Effective Measure of Visualization Literacy}
+  {\me, Alvitta Ottley}
+  {Computer Graphics Forum 42(3)\sep EuroVis 2023}
+  {\award{Best Paper Award}\doi{10.1111/cgf.14809}\arxiv{2304.07905}\acc{27}}
+
+\cvsub{Workshop papers}
+
+\pub{2025}{W2}
+  {Visualization Literacy or Skillset? Beyond the Analogy to Textual Literacy}
+  {Mara Solen, \me, Firas Moosvi, Alvitta Ottley, Tamara Munzner}
+  {IEEE VIS Workshop on Visualization for Communication (VisComm)}
+  {\doi{10.1109/viscomm69388.2025.00009}\link{Preprint}{https://doi.org/10.31219/osf.io/9rc45_v1}}
+
+\pub{2023}{W1}
+  {User Engagement with COVID-19 Visualizations on Twitter}
+  {Robert Kasumba, \me, Vishesh Patel, Micah Wolfson, Alvitta Ottley}
+  {IEEE VIS Workshop on Visualization for Communication (VisComm)}
+  {\link{Preprint}{https://osf.io/es6ua/download}}
+
+% ---------------------------------------------------------------------
+\cvsection{Teaching}
+
+\cvsub{Furman University}
+
+% When evaluations arrive, add a line like the WashU entry below:
+%   \\ \score{Effectiveness}{x.xx}{x.xx}\score{...}{...}{...}
+\entry{Fall 2026}{\what{CSC 122: Data Structures and Algorithms}\sep \sub{Instructor}}
+
+\entry{Fall 2026}{\what{CSC 105: Data, AI, and Society}\sep \sub{Instructor}}
+
+\cvsub{Washington University in St.\ Louis}
+
+\entry{Fall 2024}{\what{Introduction to Visualization}\sep \sub{Co-instructor}\\
+  \score{Effectiveness}{6.67}{6.11}\score{Responsiveness}{6.83}{6.18}\score{Recitation value}{6.80}{6.10}\\
+  \sub{\cvsmall Student course evaluations on a 1--7 scale, with the department average.}}
+
+\cvsub{Beloit College}
+
+\entry{2017--2021}{\what{Undergraduate Teaching Assistant}\\
+  Object-Oriented Programming, Data Structures \& Algorithms, Discrete Structures,
+  Computer Architecture, Fundamentals of Physics}
+
+% ---------------------------------------------------------------------
+\cvsection{Mentoring}
+
+\cvnote{Students I mentored at Washington University in St.\ Louis, and where they are now.}
+
+\row{2025}{\what{Melita Ocampo}, independent study\sep \sub{undergraduate, WashU}}
+\row{2024}{\what{Hangxiao Zhu}, master's thesis\sep \sub{now Ph.D.\ student, Texas A\&M University}}
+\row{2023}{\what{Danni Liu}, undergraduate research assistant\sep \sub{now Ph.D.\ student, University of Chicago}}
+\row{2023}{\what{Amee Rothman}, independent study\sep \sub{now Data Visualization Manager, UNHCR}}
+
+% ---------------------------------------------------------------------
+\cvsection{Media \& Talks}
+
+\cvsub{In the media}
+
+\entry{Nov 2026}{\what{AI agent at your service: Is this new tech right for you?}\\
+  WSPA 7News\sep \sub{television segment}\\
+  Interviewed on AI agents for everyday consumers: how much independence to give them,
+  taking vendors' own warnings about mistakes seriously, and the risk of prompt injection.\\[1pt]
+  \link{\faPlay\hspace{2pt}Watch segment}{https://www.youtube.com/watch?v=P7-hsIM-CiY}%
+  \link{Read story}{https://www.wspa.com/news/consumer/ai-agent-at-your-service-is-this-new-tech-right-for-you/}}
+
+\cvsub{Talks \& presentations}
+
+\entry{2025}{\what{Benchmarking Visual Language Models on Standardized Visualization Literacy Tests} \refs{P5}\\
+  EuroVis 2025, Luxembourg City, Luxembourg}
+
+\entry{2025}{\what{Visualization Library and Data, Design, and LLMs}\sep \sub{invited}\\
+  St.\ Louis Medical Librarians (SLML) Annual Awards Ceremony, St.\ Louis, MO}
+
+\entry{2023}{\what{Mini-VLAT: A Short and Effective Measure of Visualization Literacy} \refs{P1}\\
+  EuroVis 2023, Leipzig, Germany}
+
+\entry{2022}{\what{User Engagement with COVID-19 Visualizations on Twitter} \refs{W1}\\
+  IEEE VIS Workshop on Visualization for Communication, Oklahoma City, OK}
+
+\entry{2018}{\what{Poster presentation}\\
+  Midstates Consortium for Math and Science, Washington University in St.\ Louis}
+
+% ---------------------------------------------------------------------
+\cvsection{Open Source}
+
+\cvnote{Merged contributions to \href{https://github.com/python/cpython}{CPython},
+  the reference implementation of Python.}
+
+\entry{Nov 2026}{\what{\code{date.fromisoformat()} rejects trailing characters}\\
+  Fixed both the C and pure-Python parsers, with tests; backported to Python 3.15 and 3.14.\\[1pt]
+  \link{PR \#160737}{https://github.com/python/cpython/pull/160737}%
+  \link{3.14 backport}{https://github.com/python/cpython/commit/0baca623e642fad8d02c2a67c11d05e8ef7e9ccc}}
+
+\entry{Nov 2026}{\what{Resized \code{ctypes} objects no longer read or write out of bounds}\\
+  Used the type's size instead of the buffer's, preventing an over-read and a heap corruption.\\[1pt]
+  \link{PR \#160720}{https://github.com/python/cpython/pull/160720}%
+  \link{Commit 44579b0}{https://github.com/python/cpython/commit/44579b0da558b5a45b17358dffbc4a2ee947cdf7}}
+
+% ---------------------------------------------------------------------
+\cvsection{Research Support}
+
+\cvnote{National Science Foundation awards that funded my doctoral research.}
+
+\entry{NSF}{\what{HDR Institute: Institute for Data Driven Dynamical Design}\sep \$15,540,749\\
+  PI: Eric Toberer (Colorado School of Mines). Co-PIs: Ryan Adams, Alvitta Ottley,
+  Steven Lopez, Adji Bousso Dieng\\
+  \sub{Graduate Research Assistant. Compared the visualization literacy of
+  vision-language models with that of people.} \refs{P5}}
+
+\entry{NSF}{\what{CAREER: Context-Aware Visual Analytics Systems: Evolving the One-Size-Fits-All
+  Approach to Design and Evaluation}\sep \$528,223\\
+  PI: Alvitta Ottley\\
+  \sub{Graduate Research Assistant. Helped build an adaptive evaluation framework; worked on
+  visualization literacy in people and AI, and co-led the work on trust.} \refs{P1--P4}}
+
+% ---------------------------------------------------------------------
+\cvsection{Research Experience}
+
+\entry{2025}{\what{Research Scientist/Engineer Intern}, Adobe Research, Seattle, WA\\
+  Built a multi-agent LLM framework that helps people create aesthetic, visually appealing images;
+  designed the interactive interface, integrated multimodal reasoning, and ran user studies.}
+
+\entry{2024}{\what{Doctoral Student Research Intern}, American Institutes for Research, Arlington, VA\\
+  Built visual analytics tools and analyzed how air quality relates to education outcomes,
+  using air-quality and national assessment data. \refs{P6}}
+
+\entry{2021--2026}{\what{Graduate Research Assistant}, VIBE Lab, Washington University in St.\ Louis\\
+  Advisor: Alvitta Ottley\\
+  Studied visualization literacy, perception, and trust; designed and ran user studies;
+  applied vision-language models to visualization. \refs{P1--P5, W1, W2}}
+
+% ---------------------------------------------------------------------
+\cvsection{Service}
+
+\cvsub{Organizing committees}
+\row{2027}{\what{Committee Member \& Coordinator}, Eurographics Conference on Visualization (EuroVis)}
+\row{2025}{\what{Organizing Committee \& Primary Reviewer}, Visualization for Communication (VisComm) Workshop, IEEE VIS}
+\row{2024}{\what{Web Chair \& Paper Session Chair}, Visualization in Data Science (VDS), IEEE VIS}
+
+\cvsub{Reviewing}
+\row{2025--2026}{ACM Conference on Human Factors in Computing Systems (CHI)}
+\row{2024, 2026}{IEEE Visualization and Visual Analytics Conference (VIS)}
+\row{2026}{IEEE Transactions on Visualization and Computer Graphics (TVCG)}
+\row{2026}{Scientific Reports}
+\row{2026}{International Conference on Extended Reality (ICXR)}
+\row{2025}{Eurographics Conference on Visualization (EuroVis)}
+\row{2023--2024}{IEEE Pacific Visualization Conference (PacificVis)}
+\row{2024}{Visualization in Data Science (VDS), IEEE VIS}
+\row{2022--2023}{Visualization for Communication (VisComm) Workshop, IEEE VIS}
+
+% ---------------------------------------------------------------------
+\cvsection{Leadership}
+
+\row{Summer 2025}{\what{Community Intern Captain}, Adobe Research, Seattle, WA}
+\row{2024}{\what{President}, Association of Graduate Engineering Students, Washington University in St.\ Louis}
+\row{2023--2024}{\what{Consultant}, The Biotechnology and Life Science Advising Group (BALSA), St.\ Louis, MO}
+\row{2019--2021}{\what{Co-Founder \& President}, Beloit Investment Club, Beloit College}
+\row{2019}{\what{Funding Board Director}, Beloit Student Government, Beloit College}
+
+\end{cvbody}
+\end{document}
