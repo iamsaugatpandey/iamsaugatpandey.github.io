@@ -31,6 +31,8 @@ On Overleaf, upload both `.tex` and `.sty`, then set the compiler to LuaLaTeX.
     % leave the year {} for later papers in the same year
 
 \score{Effectiveness}{6.67}{6.11}             % course rating vs dept. average
+
+\row{2026}{IEEE VIS\recog{Highly Useful Review, 2026}}   % reviewing recognition
 ```
 
 Colours and sizes live at the top of `spcv.sty`; they match the website palette.

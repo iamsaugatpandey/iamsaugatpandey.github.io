@@ -89,8 +89,10 @@
 \newcounter{cvsec}
 % Start a new page only if less than #1 is left. Unlike \Needspace it adds
 % no break point otherwise, so a label right under a heading stays with it.
+% (If the page is already over-full, TeX will break on its own, so do nothing.)
 \newcommand\cvneed[1]{\ifdim\pagegoal<\maxdimen
-  \ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\newpage\fi\fi}
+  \ifdim\dimexpr\pagegoal-\pagetotal\relax>\z@
+  \ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\newpage\fi\fi\fi}
 
 % Headings, labels and notes end with \nopagebreak, so they always travel
 % to the next page together with the first entry that follows them.
@@ -117,10 +119,15 @@
 % ---------------------------------------------------------------------
 % \entry{date}{text}   use \\ for line breaks inside text
 % Each entry is boxed so it never splits across a page break.
-\newcommand\cvkeep[1]{\par\vbox{#1\par}}
-\newcommand\entry[2]{\par\addvspace{5pt}\cvkeep{\noindent\cvgut{#1}#2}}
+% Spacing is set from baseline to baseline: the gap above the box is
+% computed from its first line (a \strut) rather than the whole box height.
+\newcommand\cvkeep[1]{\par
+  \ifdim\prevdepth>-1000pt\relax
+    \vskip\dimexpr\baselineskip-\prevdepth-\ht\strutbox\relax\fi
+  \nointerlineskip\vbox{#1\par}}
+\newcommand\entry[2]{\par\addvspace{5pt}\cvkeep{\noindent\strut\cvgut{#1}#2}}
 % \row{date}{text}     a tighter single-line entry for long lists
-\newcommand\row[2]{\par\addvspace{1.5pt}\cvkeep{\noindent\cvgut{#1}#2}}
+\newcommand\row[2]{\par\addvspace{1.5pt}\cvkeep{\noindent\strut\cvgut{#1}#2}}
 
 \newcommand\what[1]{{\bfseries\color{ink}#1}}   % the main thing in an entry
 \newcommand\sub[1]{{\color{muted}#1}}           % a secondary line
@@ -141,12 +148,15 @@
 \newcommand\award[1]{\tikz[baseline=(p.base)]\node[fill=mangosoft, text=accent,
   rounded corners=2.2pt, inner xsep=4.5pt, inner ysep=1.7pt,
   font=\mediumfont\cvtiny](p){\faAward\hspace{3pt}#1};\enspace}
+% Reviewing recognition, appended to a reviewing row: \recog{Highly Useful Review}
+\newcommand\recog[1]{\hspace{8pt}\mbox{{\color{accent}\small\faAward}\hspace{3pt}%
+  {\ttfamily\cvtiny\color{accent}#1}}}
 % Acceptance rate, printed quietly
 \newcommand\acc[1]{{\ttfamily\cvtiny\color{muted}acceptance #1\%}\enspace}
 
 % Publication: \pub{year}{id}{title}{authors}{venue}{links, awards}
 \newcommand\pub[6]{%
-  \par\addvspace{6pt}\cvkeep{\noindent
+  \par\addvspace{6pt}\cvkeep{\noindent\strut
   \cvgut{#1\hfill#2\hspace{5mm}}%
   \what{#3}\\
   #4\\
